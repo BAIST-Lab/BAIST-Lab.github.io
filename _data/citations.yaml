@@ -424,3 +424,11 @@ items:
       - Jun Luo
     publisher: AAAI 2027
     date: 2027-02-16
+  - title: Reliability-Calibrated Semantic Enhancement for Representation Learning
+      on Dynamic Text-Attributed Graphs
+    authors:
+      - Ruipeng Dong
+      - Xun Zhou
+      - Qingqiang Sun
+    publisher: AAAI 2027
+    date: 2027-02-16
