@@ -329,6 +329,10 @@
                   placeholder: '每行一个作者',
                   value: text,
                   onChange: function (e) {
+                    // Keep spaces and blank lines while typing in this controlled textarea.
+                    self.updateItem(idx, { authors: e.target.value.split('\n') });
+                  },
+                  onBlur: function (e) {
                     self.updateItem(idx, {
                       authors: e.target.value.split('\n').map(function (x) { return x.trim(); }).filter(Boolean)
                     });
