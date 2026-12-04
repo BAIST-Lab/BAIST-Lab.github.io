@@ -22,9 +22,14 @@ details:
     Knowledge Discovery and Data Mining（KDD 2027）接收。
 
 
-
-
     KDD（ACM SIGKDD Conference on Knowledge Discovery and Data Mining）由美国计算机学会（Association for Computing Machinery，ACM）下属的数据挖掘及知识发现专委会（SIGKDD）主办，是数据挖掘与知识发现领域历史最悠久、影响力最高的顶级国际学术会议之一。会议内容涵盖数据挖掘、知识发现、机器学习、大数据分析、人工智能等核心方向，并在学术界与工业界具有广泛而深远的影响力。在中国计算机学会（CCF）推荐国际学术会议和期刊目录中，KDD 属于 CCF A 类会议。
+
+
+    > ### DecField: Learning Disentangled Electrostatic Fields for Human Spatiotemporal Decision-Making Prediction
+
+    >
+
+    > ###### Xinyue Wang, Kai Yang, Yajun Pan, Xun Zhou
 
 
     \
