@@ -45,6 +45,13 @@ details:
     The KDD (ACM SIGKDD Conference on Knowledge Discovery and Data Mining) is organized by the Association for Computing Machinery (ACM) through its Special Interest Group on Knowledge Discovery and Data Mining (SIGKDD). It is one of the oldest and most influential premier international conferences in data mining and knowledge discovery, covering core areas such as data mining, knowledge discovery, machine learning, big data analytics, and artificial intelligence, with broad impact across both academia and industry. In the China Computer Federation (CCF) recommended list of international conferences and journals, KDD is recognized as a CCF Class A conference.
 
 
+    > ### DecField: Learning Disentangled Electrostatic Fields for Human Spatiotemporal Decision-Making Prediction
+
+    >
+
+    > ###### Xinyue Wang, Kai Yang, Yajun Pan, Xun Zhou
+
+
     DecField focuses on human spatiotemporal decision-making prediction, aiming to improve the accuracy and interpretability of individual behavior prediction in scenarios such as urban mobility. Existing methods struggle to explicitly disentangle dynamic environmental observations from habitual spatiotemporal patterns, while their explanations often remain limited to sample-level feature associations.
 
 
