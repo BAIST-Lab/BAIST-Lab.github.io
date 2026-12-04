@@ -5,6 +5,10 @@ image: images/news/kdd-27.webp
 detail_images:
   - images/news/Decfield.webp
 date: 2026-12-01
+permalink: /2026/12/04/实验室研究成果decfield被kdd-27接收.html
+redirect_from:
+  - /2026/12/01/实验室研究成果decfield被kdd-27接收.html
+  - /2026/12/03/实验室研究成果decfield被kdd-27接收.html
 news_type:
   preset: paper
 summary_text:

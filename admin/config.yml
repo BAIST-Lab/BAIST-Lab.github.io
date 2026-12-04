@@ -54,6 +54,8 @@ collections:
     summary: "{{title}} / {{title_en}}"
     sortable_fields: [date, commit_date, title, title_en]
     fields:
+      - {label: 固定网址, name: permalink, widget: hidden, required: false}
+      - {label: 兼容旧网址, name: redirect_from, widget: hidden, required: false}
       - {label: 中文标题（中文版主页卡片及详情页显示）, name: title, widget: string}
       - {label: English Title（英文版主页卡片及详情页显示）, name: title_en, widget: string}
       - label: 照片（主页卡片左侧显示）
