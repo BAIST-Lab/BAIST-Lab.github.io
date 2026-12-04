@@ -5,7 +5,9 @@
   - filter out blank sections
 -->
 
-{% assign content = include.content %}
+{% comment %}CMS Markdown images use repository paths; resolve them from the site root, including preview baseurl.{% endcomment %}
+{% assign image_src_prefix = "images/" | relative_url | prepend: 'src="' %}
+{% assign content = include.content | replace: 'src="images/', image_src_prefix %}
 
 {% assign sections = content | split: "<!-- section break -->" | array_filter %}
 
