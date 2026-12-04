@@ -4,7 +4,7 @@ title_en: Lab Paper DecField Accepted by KDD 27
 image: images/news/kdd-27.webp
 detail_images:
   - images/news/Decfield.webp
-date: 2026-12-04
+date: 2026-12-01
 news_type:
   preset: paper
 summary_text:
