@@ -404,3 +404,12 @@ items:
     date: 2026-07-01
     link: https://doi.org/10.18653/v1/2026.findings-acl.1835
     type: conference
+  - title: "DecField: Learning Disentangled Electrostatic Fields for Human
+      Spatiotemporal Decision-Making Prediction"
+    authors:
+      - Xinyue Wang
+      - Kai Yang
+      - Yajun Pan
+      - Xun Zhou
+    publisher: KDD 2027
+    date: 2027-08-01
