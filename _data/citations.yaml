@@ -410,14 +410,14 @@ items:
       - Xinyue Wang
       - Kai Yang
       - Yajun Pan
-      - Xun Zhou
+      - Xun Zhou*
     publisher: KDD 2027
     date: 2027-08-01
   - title: "Learning Globally Correlated Latents: Consistent Spatio-Temporal Graph
       Generation from Local Subgraphs"
     authors:
       - Yaopu Zhang
-      - Xun Zhou
+      - Xun Zhou*
       - Lei Xu
       - Yu Fan
       - Kai Yang
@@ -428,7 +428,26 @@ items:
       on Dynamic Text-Attributed Graphs
     authors:
       - Ruipeng Dong
-      - Xun Zhou
+      - Xun Zhou*
       - Qingqiang Sun
     publisher: AAAI 2027
     date: 2027-02-16
+  - title: Category-Anchored Large Language Models for Next POI Recommendation
+    authors:
+      - Lexi Bai
+      - Xiaopeng Zeng
+      - Xun Zhou*
+      - Yuanshao Zhu
+      - James Jianqiao Yu
+    publisher: ICDE 2027
+    date: 2027-05-17
+  - title: "HARP: Training-Free Dual-Profile Agentic Communication for LLM-Based
+      Recommendation"
+    authors:
+      - Zhen Tao
+      - Xun Zhou*
+      - Xuhui Chen
+      - Ziyue Qiao
+      - Qingqiang Sun
+    publisher: NeurIPS 2026
+    date: 2026-12-06
