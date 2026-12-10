@@ -451,3 +451,14 @@ items:
       - Qingqiang Sun
     publisher: NeurIPS 2026
     date: 2026-12-06
+  - title: "XTraj: A Coarse-to-Fine Autoregressive Framework for Transferable
+      Trajectory Generation"
+    authors:
+      - Chao Wang
+      - Zhiquan Lao
+      - Xinwei Fang
+      - Yuanshao Zhu
+      - Xun Zhou
+      - James Jianqiao Yu
+    publisher: NeurIPS 2026
+    date: 2026-12-06
