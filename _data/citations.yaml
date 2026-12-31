@@ -146,7 +146,8 @@ items:
       - Zenglin Xu
     publisher: ICLR 2026
     date: 2026-03-01
-  - id: doi:10.1145/3770855.3817747
+  - hidden: true
+    id: doi:10.1145/3770855.3817747
     title: "HURST: Heterogeneity-Adaptive Urban Foundation Models for Spatiotemporal
       Prediction via Self-Partitional Mixture-of-Spatial-Experts"
     authors:
