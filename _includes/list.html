@@ -2,12 +2,15 @@
 {% assign data = site.data[include.data]
   | default: site[include.data]
   | default: emptyarray
-  | data_filter: include.filter
-  | data_filter: "hidden != true"
 %}
 
 {% if data.items %}
   {% assign data = data.items
+    | data_filter: include.filter
+    | data_filter: "hidden != true"
+  %}
+{% else %}
+  {% assign data = data
     | data_filter: include.filter
     | data_filter: "hidden != true"
   %}
