@@ -47,5 +47,7 @@ jobs:
         uses: JamesIves/github-pages-deploy-action@v4.8.0
         with:
           folder: _site
+          # Remove generated pages that no longer exist in the source branch.
+          clean: true
           clean-exclude: ${{ env.PREVIEWS_FOLDER }}
           force: false
