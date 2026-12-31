@@ -56,6 +56,7 @@ collections:
     fields:
       - {label: 固定网址, name: permalink, widget: hidden, required: false}
       - {label: 兼容旧网址, name: redirect_from, widget: hidden, required: false}
+      - {label: 隐藏（不在网站显示）, name: hidden, widget: boolean, default: false, required: false, hint: "隐藏后不会生成公开页面或出现在网站列表。公开仓库中的源文件仍可被查看，请勿存放敏感信息。"}
       - {label: 中文标题（中文版主页卡片及详情页显示）, name: title, widget: string}
       - {label: English Title（英文版主页卡片及详情页显示）, name: title_en, widget: string}
       - label: 照片（主页卡片左侧显示）
@@ -143,6 +144,7 @@ collections:
     summary: "{{name.zh}} / {{name.en}}"
     sortable_fields: [commit_date, date, title]
     fields:
+      - {label: 隐藏（不在网站显示）, name: hidden, widget: boolean, default: false, required: false, hint: "隐藏后不会生成公开页面或出现在网站列表。公开仓库中的源文件仍可被查看，请勿存放敏感信息。"}
       - {label: 英文姓名（用于网址文件名）, name: title, widget: string}
       - label: 姓名
         name: name
@@ -230,6 +232,7 @@ collections:
     summary: "{{name.zh}} / {{name.en}}"
     sortable_fields: [commit_date, start_date, end_date, title]
     fields:
+      - {label: 隐藏（不在网站显示）, name: hidden, widget: boolean, default: false, required: false, hint: "隐藏后不会生成公开页面或出现在网站列表。公开仓库中的源文件仍可被查看，请勿存放敏感信息。"}
       - {label: 项目英文简称（用于网址文件名）, name: title, widget: string, hint: 仅用于后台识别和生成网址，不在网页正文中显示。}
       - label: 项目名称
         name: name
@@ -269,6 +272,7 @@ collections:
     summary: "{{name.zh}} / {{name.en}}"
     sortable_fields: [commit_date, order, title]
     fields:
+      - {label: 隐藏（不在网站显示）, name: hidden, widget: boolean, default: false, required: false, hint: "隐藏后不会生成公开页面或出现在网站列表。公开仓库中的源文件仍可被查看，请勿存放敏感信息。"}
       - {label: 分类标识, name: title, widget: string, pattern: ['^[a-z0-9]+(?:-[a-z0-9]+)*$', '请使用小写英文字母、数字和连字符'], hint: 例如 spatiotemporal-foundation-models；代表工作使用该标识建立关联，创建后不建议修改。}
       - label: 分类名称
         name: name
@@ -297,6 +301,7 @@ collections:
     summary: "{{name.zh}} / {{name.en}}"
     sortable_fields: [commit_date, title, category]
     fields:
+      - {label: 隐藏（不在网站显示）, name: hidden, widget: boolean, default: false, required: false, hint: "隐藏后不会生成公开页面或出现在网站列表。公开仓库中的源文件仍可被查看，请勿存放敏感信息。"}
       - {label: 工作英文简称（用于网址文件名）, name: title, widget: string, hint: 仅用于后台识别和生成网址，不在网页正文中显示。}
       - label: 分类
         name: category
@@ -364,6 +369,7 @@ collections:
             widget: paperlist
             hint: 输入标题或 DOI 可自动获取作者、日期、期刊/会议等信息；未命中或需微调时可手动修改。
             fields:
+              - {label: 隐藏（不在网站显示）, name: hidden, widget: boolean, default: false, required: false, hint: "隐藏后不会出现在网站列表。公开仓库中的源文件仍可被查看，请勿存放敏感信息。"}
               - {label: ID（DOI 或备注）, name: id, widget: string, required: false}
               - {label: 标题, name: title, widget: string}
               - label: 作者

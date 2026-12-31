@@ -60,7 +60,7 @@
         var createClass = window.createClass || (CMS && CMS.createClass);
         if (!h || !createClass) return;
 
-        var FIELD_ORDER = ['id', 'title', 'authors', 'publisher', 'date', 'link', 'code', 'pdf', 'type'];
+        var FIELD_ORDER = ['hidden', 'id', 'title', 'authors', 'publisher', 'date', 'link', 'code', 'pdf', 'type'];
 
         function toArr(v) {
           return v && typeof v.toJS === 'function' ? v.toJS() : v || [];
@@ -157,6 +157,7 @@
         }
 
         var FIELDS = [
+          { name: 'hidden', label: '隐藏（不在网站显示）' },
           { name: 'id', label: 'ID（DOI 或备注）' },
           { name: 'title', label: '标题' },
           { name: 'authors', label: '作者（每行一个）' },
@@ -320,6 +321,18 @@
           renderField: function (paper, idx, f) {
             var self = this;
             var val = paper[f.name];
+            if (f.name === 'hidden') {
+              return h('div', { className: 'paper-field', key: f.name }, [
+                h('label', null, [
+                  h('input', {
+                    type: 'checkbox',
+                    checked: val === true,
+                    onChange: function (e) { self.updateItem(idx, { hidden: e.target.checked }); }
+                  }),
+                  ' ' + f.label
+                ])
+              ]);
+            }
             if (f.name === 'authors') {
               var text = (val || []).join('\n');
               return h('div', { className: 'paper-field', key: f.name }, [
