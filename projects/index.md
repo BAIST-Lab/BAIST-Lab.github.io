@@ -11,12 +11,15 @@ nav:
 
 {% include section.html %}
 
-{% assign featured_publications = site.featured_publications %}
+{% assign featured_publications = site.featured_publications | where_exp: "publication", "publication.hidden != true" %}
 {% if featured_publications.size > 0 %}
 <h2 class="lang-zh">代表工作</h2>
 <h2 class="lang-en">Featured Works</h2>
 
-{% assign featured_categories = site.featured_categories | sort: "order" %}
+{% assign featured_categories = site.featured_categories
+  | where_exp: "category", "category.hidden != true"
+  | sort: "order"
+%}
 <div class="featured-publication-categories">
 {% for category in featured_categories %}
 {% assign category_works = featured_publications | where: "category", category.title %}
@@ -62,7 +65,11 @@ nav:
 {% include section.html %}
 {% endif %}
 
-{% assign results = site.projects | sort: "start_date" | reverse %}
+{% assign results = site.projects
+  | where_exp: "project", "project.hidden != true"
+  | sort: "start_date"
+  | reverse
+%}
 {% if results.size > 0 %}
 <h2 class="lang-zh">研究课题</h2>
 <h2 class="lang-en">Research Topics</h2>

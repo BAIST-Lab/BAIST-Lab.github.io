@@ -1,5 +1,6 @@
 {% if include.lookup %}
   {% assign citations = site.data.citations.items | default: site.data.citations %}
+  {% assign citations = citations | where_exp: "citation", "citation.hidden != true" %}
   {% assign citation = citations
     | where_exp: "citation",
       "citation.id == include.lookup or citation.title contains include.lookup"
@@ -25,6 +26,7 @@
     </div>
   </div>
 {% else %}
+{% if citation.hidden != true %}
 <div class="citation-container">
   <div class="citation">
     {% if include.style == "rich" %}
@@ -126,4 +128,5 @@
     </div>
   </div>
 </div>
+{% endif %}
 {% endif %}

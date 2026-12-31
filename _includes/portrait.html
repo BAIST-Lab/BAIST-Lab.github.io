@@ -1,6 +1,6 @@
 {% if include.lookup %}
   {% assign member = site.members 
-    | where_exp: "member", "member.slug == include.lookup"
+    | where_exp: "member", "member.slug == include.lookup and member.hidden != true"
     | first
   %}
 {% else %}

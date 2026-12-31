@@ -3,10 +3,14 @@
   | default: site[include.data]
   | default: emptyarray
   | data_filter: include.filter
+  | data_filter: "hidden != true"
 %}
 
 {% if data.items %}
-  {% assign data = data.items | data_filter: include.filter %}
+  {% assign data = data.items
+    | data_filter: include.filter
+    | data_filter: "hidden != true"
+  %}
 {% endif %}
 
 {% if include.sort %}

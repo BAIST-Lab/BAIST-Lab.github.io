@@ -19,6 +19,7 @@ body_class: page-top-level
 <h2 class="lang-zh center">最新进展</h2>
 <h2 class="lang-en center">Highlights</h2>
 
-{% for post in site.posts %}
+{% assign visible_posts = site.posts | where_exp: "post", "post.hidden != true" %}
+{% for post in visible_posts %}
 {% include news.html url=post.url title=post.title title_en=post.title_en image=post.image date=post.date news_type=post.news_type summary=post.summary_text %}
 {% endfor %}
